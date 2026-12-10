@@ -4,21 +4,26 @@
   <meta charset="utf-8">
   <title>Jogo da Forca</title>
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js"></script>
   <h1>Jogo da Forca Online</h1>
 </head>
 <body>
+		<div id="exibirPal"> </div>
 
 		<label for="letra">Advinhe uma letra:</label>
 		<input type="text" id="letraAdv" placeholder="Ex: A" maxlength=1></br>
 		<label for="palavra">Advinhe a palavra:</label>
-		<input type="text" id="palAdv" placeholder="Ex: Banana"></br>
+		<input type="text" id="palAdv" placeholder="Ex: banana"></br>
 		
-		<button onclick="advLet()">Advinhar letra!</button>
-		<button onclick="advPal()">Advinhar Palavra!</button>
-		<button onclick="GerarPal()">Gerar nova palavra</button>
+		<button id="advLet" onclick="chutLet()">Advinhar letra!</button>
+		<button id="advPal" onclick="chutPal()">Advinhar palavra!</button>
 		
-		<pre id="saida1"></pre>
+		<p></p>
+		<div>Letras Chutadas:</div></br>
+		<div id="chutes"> </div>
+		<p></p>
+		<div id="mensagem"> </div>
+		<button id="reiniciar" onclick='ComecarJogo()'>Recomeçar o jogo!</button>
 		
+		<script src="js/script.js"></script>
 </body>
 </html>
