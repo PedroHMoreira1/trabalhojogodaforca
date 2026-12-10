@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Jogo da Forca</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js"></script>
+  <h1>Jogo da Forca Online</h1>
+</head>
+<body>
+
+		<label for="letra">Advinhe uma letra:</label>
+		<input type="text" id="letraAdv" placeholder="Ex: A" maxlength=1></br>
+		<label for="palavra">Advinhe a palavra:</label>
+		<input type="text" id="palAdv" placeholder="Ex: Banana"></br>
+		
+		<button onclick="advLet()">Advinhar letra!</button>
+		<button onclick="advPal()">Advinhar Palavra!</button>
+		<button onclick="GerarPal()">Gerar nova palavra</button>
+		
+		<pre id="saida1"></pre>
+		
+</body>
+</html>
