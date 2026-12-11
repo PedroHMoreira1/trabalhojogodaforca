@@ -12,6 +12,11 @@ body {
 	color: #024944;
 }
 
+img {
+	height: 20rem;
+	width: auto;
+}
+
 
 div {
     text-align: center;
