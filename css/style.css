@@ -1,43 +1,103 @@
-@media only screen and (min-width: 600px) {  
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
 
-	div {
-		text-align: center;
-	}
+body {
+    margin: 0;
+    padding: 16px;
+    font-family: Arial, sans-serif;
+}
 
-	h1 {
-		text-align: center;
-		font-size: 70px;
-	}
+div {
+    text-align: center;
+}
 
-	label {
-		margin-left: 30px;
-		margin-top: 5px;
-		font-size: 30px;
-	}
+h1 {
+    margin: 16px 0;
+    font-size: clamp(2rem, 8vw, 4.375rem);
+    line-height: 1.15;
+    text-align: center;
+}
 
-	input{
-		margin-left: 5px;
-		margin-top: 20px;
-	}
+label {
+    display: inline-block;
+    margin: 8px 6px 4px;
+    font-size: clamp(1rem, 4vw, 1.5rem);
+}
 
-	button {
-		margin: 0 auto;
-		display: block;
-		margin-top:10px;
-		font-size: 20px;
-	}
+input {
+    display: inline-block;
+    width: min(100%, 320px);
+    min-height: 44px;
+    margin: 8px 4px;
+    padding: 10px 12px;
+    font: inherit;
+    font-size: 16px; /* evita zoom automático em campos no iOS */
+}
 
-	#exibirPal {
-		font-size: 80px;
-	}
+button {
+    display: block;
+    width: min(100%, 320px);
+    min-height: 44px;
+    margin: 12px auto;
+    padding: 10px 16px;
+    font: inherit;
+    font-size: 1.125rem;
+    cursor: pointer;
+}
 
-	#mensagem {
-		font-size: 40px;
-		margin-top:10px;
-	}
+#exibirPal {
+    font-size: clamp(2.5rem, 12vw, 5rem);
+    overflow-wrap: anywhere;
+}
 
-	#chutes, #aviChut {
-		font-size: 20px;
-		margin-top:10px;
-	}
+#mensagem {
+    margin-top: 10px;
+    font-size: clamp(1.25rem, 5vw, 2.5rem);
+    overflow-wrap: anywhere;
+}
+
+#chutes,
+#aviChut {
+    margin-top: 10px;
+    font-size: clamp(1rem, 3.5vw, 1.25rem);
+}
+
+/* Telas maiores */
+@media only screen and (min-width: 600px) {
+    body {
+        padding: 24px;
+    }
+
+    label {
+        margin: 5px 0 0 30px;
+        font-size: 30px;
+    }
+
+    input {
+        width: auto;
+        margin: 20px 0 0 5px;
+    }
+
+    button {
+        width: auto;
+        min-width: 140px;
+        margin-top: 10px;
+        font-size: 20px;
+    }
+
+    #exibirPal {
+        font-size: 80px;
+    }
+
+    #mensagem {
+        font-size: 40px;
+    }
+
+    #chutes,
+    #aviChut {
+        font-size: 20px;
+    }
 }
