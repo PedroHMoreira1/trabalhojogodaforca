@@ -3,7 +3,11 @@
 	const ListaPal = ['caneca', 'garfo', 'janela', 'estojo', 
 	'elefante', 'girafa', 'passarinho', 'peixe', 'amarelo', 'branco', 
 	'nuvem', 'limonada', 'geleia', 'chocolate', 'brigadeiro', 'abacaxi', 'lasanha', 
-	'biblioteca', 'aeroporto', 'montanha', 'deserto', 'caverna', 'museu'];
+	'biblioteca', 'aeroporto', 'montanha', 'deserto', 'caverna', 'museu',
+	"Axioma", "Azulejo", "Balaustre", "Catarro", "Crespo", "Cripta", "Duplex", 
+	"Fucsia", "Girar", "Gnostico", "Haicai", "Hidrofobico", "Hifen", "Ictericia", "Indigno", "Intrigante", 
+	"Jazz", "Marfim", "Onix", "Orquidario", "Psique", "Quartzo", "Quiz", "Tonto", "Topazio", "Valsa" , 
+	"Vaporizar", "Vertiginoso", "Vortice", "Xilofone", "Zirconi"];
 	
 //variaveis
 	let PalEscol;
@@ -21,6 +25,7 @@ function ComecarJogo() {
 	
 	
 	PalEscol = ListaPal[Math.floor(Math.random()*ListaPal.length)];
+	console.log(PalEscol);
 	PalExib = Array(PalEscol.length).fill('_');
 	LetrasChut = [];
 	chutePal = [];
