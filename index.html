@@ -8,21 +8,26 @@
 </head>
 <body>
 		<div id="exibirPal"> </div>
+		
+		<div>
+			<div id="mensagem"> </div>
+			<label for="letra">Advinhe uma letra:</label>
+			<input type="text" id="letraAdv" placeholder="Ex: A" maxlength=1></br>
+			<label for="palavra">Advinhe a palavra:</label>
+			<input type="text" id="palAdv" placeholder="Ex: banana"></br>
+		</div>
 
-		<label for="letra">Advinhe uma letra:</label>
-		<input type="text" id="letraAdv" placeholder="Ex: A" maxlength=1></br>
-		<label for="palavra">Advinhe a palavra:</label>
-		<input type="text" id="palAdv" placeholder="Ex: banana"></br>
+		<div>
+			<button id="advLet" onclick="chutLet()">Advinhar letra!</button>
+			<button id="advPal" onclick="chutPal()">Advinhar palavra!</button>
+			<button id="reiniciar" onclick='ComecarJogo()'>Recomeçar o jogo!</button>
+		</div>
 		
-		<button id="advLet" onclick="chutLet()">Advinhar letra!</button>
-		<button id="advPal" onclick="chutPal()">Advinhar palavra!</button>
 		
-		<p></p>
-		<div>Letras Chutadas:</div></br>
+		<div id="aviChut">Letras Chutadas:</div>
 		<div id="chutes"> </div>
-		<p></p>
-		<div id="mensagem"> </div>
-		<button id="reiniciar" onclick='ComecarJogo()'>Recomeçar o jogo!</button>
+
+
 		
 		<script src="js/script.js"></script>
 </body>
