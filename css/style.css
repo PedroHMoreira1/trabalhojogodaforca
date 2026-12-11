@@ -10,6 +10,8 @@ body {
     font-family: Arial;
 	background-color: #C7984F;
 	color: #024944;
+}
+
 
 div {
     text-align: center;
@@ -55,7 +57,7 @@ button {
 	color: #F9D779;
 }
 
-#mensagem {
+#mensagem, #palCert {
     margin-top: 10px;
     font-size: clamp(1.25rem, 5vw, 2.5rem);
     overflow-wrap: anywhere;

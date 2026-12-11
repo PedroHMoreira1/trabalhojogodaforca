@@ -10,6 +10,7 @@
 	let PalExib;
 	let LetrasChut;
 	let TentRest;
+	let numErros;
 	let chutePal;
 
 
@@ -20,11 +21,11 @@ function ComecarJogo() {
 	
 	
 	PalEscol = ListaPal[Math.floor(Math.random()*ListaPal.length)];
-	console.log(PalEscol);
 	PalExib = Array(PalEscol.length).fill('_');
 	LetrasChut = [];
 	chutePal = [];
-	TentRest = 8;
+	TentRest = 7;
+	numErros = 0;
 	
 	Exibicao()
 	
@@ -35,17 +36,28 @@ function Exibicao(){
 	document.getElementById('chutes').innerText = `${LetrasChut.join(', ')}`;
 	
 	document.getElementById('mensagem').innerText = '';
+	document.getElementById('palCert').innerText = '';
+	
+	document.getElementById('imagem').src = `img/forca${numErros}.png`;
 	
 	if(TentRest === 0) {
-		encerrarJogo("Você Falhou!" + "\nA palavra era: " + PalEscol + "!");
+		document.getElementById('imagem').src = `img/forca7.png`;
+		encerrarJogo("Você Falhou em adivinhar a palavra!");
+		palCert("A palavra certa era: ");
 	} else if(!PalExib.includes('_')) {
-		encerrarJogo("Você Acertou a palavra!" + "\nA palavra era: " + PalEscol + "!");
+		document.getElementById('imagem').src = `img/forca8.png`;
+		encerrarJogo("Você Acertou a palavra!");
+		palCert("A palavra era: ");
 	}
 	
 	if(chutePal === true){
-		encerrarJogo("Você Acertou a palavra!" + "\nA palavra era: " + PalEscol + "!");
+		document.getElementById('imagem').src = `img/forca8.png`;
+		encerrarJogo("Você Acertou a palavra!");
+		palCert("A palavra era: ");
 	} else if(chutePal === false) {
-		encerrarJogo("Você errou a palavra!" + "\nA palavra era: " + PalEscol + "!");
+		document.getElementById('imagem').src = `img/forca7.png`;
+		encerrarJogo("Você ERROU a palavra!");
+		palCert("A palavra certa era: ");
 	}
 }
 
@@ -64,6 +76,8 @@ function chutLet() {
 	
 	LetrasChut.push(letra);
 	
+	
+	
 	if(PalEscol.includes(letra)) {
 		for (let i=0; i<PalEscol.length; i++) {
 			if(PalEscol[i] === letra){
@@ -72,6 +86,12 @@ function chutLet() {
 		}
 	} else{
 		TentRest--;
+		numErros++;
+		if(TentRest === 0){
+		for (let i=0; i<PalEscol.length; i++) {
+			PalExib[i] = PalEscol[i];
+		}
+	}
 	}
 	
 	letraEntr.value = '';
@@ -91,6 +111,11 @@ function chutPal() {
 		chutePal=true;
 	} else{
 		chutePal=false;
+		numErros=7;
+	}
+	
+	for (let i=0; i<PalEscol.length; i++) {
+			PalExib[i] = PalEscol[i];
 	}
 
 	palEntr.value = '';
@@ -107,9 +132,15 @@ function encerrarJogo(mensagem) {
 	document.getElementById('mensagem').innerText = mensagem;
 	
 	document.getElementById('reiniciar').style.display = 'block';
+	
+	window.scrollTo({ top: 0, behavior: 'smooth' }) 
+	
 }
 
-
+function palCert(mensagem2) {
+	document.getElementById('palCert').style.display = 'block';
+	document.getElementById('palCert').innerText = mensagem2;
+}
 
 
 window.load = ComecarJogo();
