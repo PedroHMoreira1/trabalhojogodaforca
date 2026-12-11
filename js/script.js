@@ -24,7 +24,7 @@ function ComecarJogo() {
 	
 	
 	PalEscol = ListaPal[Math.floor(Math.random()*ListaPal.length)];
-	console.log(PalEscol);
+
 	PalExib = Array(PalEscol.length).fill('_');
 	LetrasChut = [];
 	chutePal = [];
