@@ -4,37 +4,37 @@ div {
 
 h1 {
 	text-align: center;
-	font-size: 70px;
+	font-size: 75px;
 }
 
 label {
 	margin-left: 30px;
-	margin-top: 15px;
-	font-size: 30px;
+	margin-top: 8px;
+	font-size: 35px;
 }
 
 input{
-	margin-left: 5px;
-	margin-top: 20px;
+	margin-left: 8px;
+	margin-top: 25px;
 }
 
 button {
 	margin: 0 auto;
     display: block;
-	margin-top:10px;
-	font-size: 20px;
+	margin-top:15px;
+	font-size: 25px;
 }
 
 #exibirPal {
-	font-size: 80px;
+	font-size: 85px;
 }
 
 #mensagem {
-	font-size: 40px;
-	margin-top:10px;
+	font-size: 45px;
+	margin-top:15px;
 }
 
 #chutes, #aviChut {
-	font-size: 20px;
-	margin-top:10px;
+	font-size: 25px;
+	margin-top:15px;
 }
