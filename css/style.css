@@ -1,46 +1,4 @@
-div {
-	text-align: center;
-}
-
-h1 {
-	text-align: center;
-	font-size: 70px;
-}
-
-label {
-	margin-left: 30px;
-	margin-top: 5px;
-	font-size: 30px;
-}
-
-input{
-	margin-left: 5px;
-	margin-top: 20px;
-}
-
-button {
-	margin: 0 auto;
-	display: block;
-	margin-top:10px;
-	font-size: 20px;
-}
-
-#exibirPal {
-	font-size: 80px;
-}
-
-#mensagem {
-	font-size: 40px;
-	margin-top:10px;
-}
-
-#chutes, #aviChut {
-	font-size: 20px;
-	margin-top:10px;
-}
-
-
-@media (min-width: 600px) {  
+@media only screen and (min-width: 600px) {  
 
 	div {
 		text-align: center;
@@ -52,31 +10,21 @@ button {
 	}
 
 	label {
-		text-align: center;
-		margin-left: 32.5rem;
-		margin-top: 0.5rem;
+		margin-left: 30px;
+		margin-top: 5px;
 		font-size: 30px;
-		display: flex;
-		flex-wrap: wrap;
-
 	}
 
 	input{
-		text-align: center;
-		margin-left: 34.6rem;
-		margin-top: 0.5rem;
-		display: flex;
-		flex-wrap: wrap;
+		margin-left: 5px;
+		margin-top: 20px;
 	}
 
 	button {
-		text-align: center;
 		margin: 0 auto;
 		display: block;
-		margin-top:0.5rem;
+		margin-top:10px;
 		font-size: 20px;
-		display: flex;
-		flex-wrap: wrap;
 	}
 
 	#exibirPal {
