@@ -10,21 +10,31 @@
 	}
 
 	label {
-		margin-left: 30px;
-		margin-top: 5px;
+		text-align: center;
+		margin-left: 32.5rem;
+		margin-top: 0.5rem;
 		font-size: 30px;
+		display: flex;
+		flex-wrap: wrap;
+
 	}
 
 	input{
-		margin-left: 5px;
-		margin-top: 20px;
+		text-align: center;
+		margin-left: 34.6rem;
+		margin-top: 0.5rem;
+		display: flex;
+		flex-wrap: wrap;
 	}
 
 	button {
+		text-align: center;
 		margin: 0 auto;
 		display: block;
-		margin-top:10px;
+		margin-top:0.5rem;
 		font-size: 20px;
+		display: flex;
+		flex-wrap: wrap;
 	}
 
 	#exibirPal {
