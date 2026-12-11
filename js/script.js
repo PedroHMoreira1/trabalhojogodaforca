@@ -37,15 +37,15 @@ function Exibicao(){
 	document.getElementById('mensagem').innerText = '';
 	
 	if(TentRest === 0) {
-		encerrarJogo("Você Falhou!" + "\nA palavra era: " + PalEscol);
+		encerrarJogo("Você Falhou!" + "\nA palavra era: " + PalEscol + "!");
 	} else if(!PalExib.includes('_')) {
-		encerrarJogo("Você Acertou a palavra!" + "\nA palavra era: " + PalEscol);
+		encerrarJogo("Você Acertou a palavra!" + "\nA palavra era: " + PalEscol + "!");
 	}
 	
 	if(chutePal === true){
-		encerrarJogo("Você Acertou a palavra!" + "\nA palavra era: " + PalEscol);
+		encerrarJogo("Você Acertou a palavra!" + "\nA palavra era: " + PalEscol + "!");
 	} else if(chutePal === false) {
-		encerrarJogo("Você errou a palavra!" + "\nA palavra era: " + PalEscol);
+		encerrarJogo("Você errou a palavra!" + "\nA palavra era: " + PalEscol + "!");
 	}
 }
 
