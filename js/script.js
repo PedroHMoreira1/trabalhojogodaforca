@@ -3,11 +3,10 @@
 	const ListaPal = ['caneca', 'garfo', 'janela', 'estojo', 
 	'elefante', 'girafa', 'passarinho', 'peixe', 'amarelo', 'branco', 
 	'nuvem', 'limonada', 'geleia', 'chocolate', 'brigadeiro', 'abacaxi', 'lasanha', 
-	'biblioteca', 'aeroporto', 'montanha', 'deserto', 'caverna', 'museu',
-	"Axioma", "Azulejo", "Balaustre", "Catarro", "Crespo", "Cripta", "Duplex", 
-	"Fucsia", "Girar", "Gnostico", "Haicai", "Hidrofobico", "Hifen", "Ictericia", "Indigno", "Intrigante", 
-	"Jazz", "Marfim", "Onix", "Orquidario", "Psique", "Quartzo", "Quiz", "Tonto", "Topazio", "Valsa" , 
-	"Vaporizar", "Vertiginoso", "Vortice", "Xilofone", "Zirconi"];
+	'biblioteca', 'aeroporto', 'montanha', 'deserto', 'caverna', 'museu', 'axioma', 'aulejo', 'balaustre', 'catarro', 'crespo', 'cripta', 'duplex', 
+	'fucsia', 'girar', 'gnostico', 'haicai', 'hidrofobico', 'hifen', 'ictericia', 'indigno', 'intrigante', 
+	'jazz', 'marfim', 'onix', 'orquidario', 'psique', 'quartzo', 'quiz', 'tonto', 'topazio', 'valsa' , 
+	'vaporizar', 'vertiginoso', 'vortice', 'xilofone', 'zirconi'];
 	
 //variaveis
 	let PalEscol;
