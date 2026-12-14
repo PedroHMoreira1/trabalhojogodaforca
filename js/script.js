@@ -146,8 +146,9 @@ function chutPal() {
 	
 	
 }
-
+//função para encerrar o jogo
 function encerrarJogo(mensagem) {
+	//desabilitar campos do formulario e habilitar o botão de reinicio
 	document.getElementById('advLet').disabled = true;
 	document.getElementById('advPal').disabled = true;
 	document.getElementById('mensagem').style.display = 'block';
@@ -158,11 +159,11 @@ function encerrarJogo(mensagem) {
 	window.scrollTo({ top: 0, behavior: 'smooth' }) 
 	
 }
-
+//função para mostrar a palavra certa
 function palCert(mensagem2) {
 	document.getElementById('palCert').style.display = 'block';
 	document.getElementById('palCert').innerText = mensagem2;
 }
 
-
+//carregar a funçao de começar o jogo ao iniciar a pagina
 window.load = ComecarJogo();
