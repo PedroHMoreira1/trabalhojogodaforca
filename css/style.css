@@ -52,7 +52,7 @@ div {
 
 h1 {
     margin: 16px 0;
-    font-size: clamp(2rem, 8vw, 4.375rem);
+    font-size: clamp(1.75rem, 7vw, 4rem);
     line-height: 1.15;
     text-align: center;
 }
@@ -110,28 +110,28 @@ button {
 /* Telas maiores */
 @media only screen and (min-width: 600px) {
     body {
-        padding: 24px;
+        padding: 20px;
     }
 
     label {
-        margin: 5px 0 0 30px;
-        font-size: 30px;
+        margin: 3px 0 0 25px;
+        font-size: 25px;
     }
 
     input {
         width: auto;
-        margin: 20px 0 0 5px;
+        margin: 15px 0 0 5px;
     }
 
     button {
         width: auto;
-        min-width: 140px;
+        min-width: 120px;
         margin-top: 10px;
-        font-size: 20px;
+        font-size: 16px;
     }
 	
 	button:hover {
-		width: 250px;
+		width: 230px;
 		height: auto;
         min-width: 140px;
         margin-top: 10px;
@@ -139,16 +139,16 @@ button {
 	}
 
     #exibirPal {
-        font-size: 80px;
+        font-size: 70px;
     }
 
     #mensagem {
-        font-size: 40px;
+        font-size: 30px;
     }
 
     #chutes,
     #aviChut, 
 	#criador {
-        font-size: 20px;
+        font-size: 15px;
     }
 }
